@@ -19,12 +19,3 @@ src="https://imgur.com/ybFo5cW.png"/>](https://kiwibarrett.straw.page)
 src="https://imgur.com/36ovhxH.png"/>](https://pronouns.cc/@kiwiconiccc)
 <img width="1000" 
 src="https://imgur.com/e1yK4W3.png"/>
-## what should i do today?
- - [ ] get a job
- - [ ] shower for the first time ever
- - [ ] turn into a better human being
- - [x] glaze avpol 
-
-
-32[shrimpo 🍓🍣 int dnc mv] no..! *uses my saiki powers to make kiwi remember his old past memories of us and fictionkilled family together to prevent him from becoming evil as kiwi starts panicking and cries in fear as he remembers all the happy ans sad memories and then gurns bavk to normal*
-
