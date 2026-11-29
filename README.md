@@ -22,7 +22,6 @@ src="https://imgur.com/e1yK4W3.png"/>
 ## what should i do today?
  - [ ] get a job
  - [ ] shower for the first time ever
- - [x] do yumeship art
  - [ ] turn into a better human being
  - [x] glaze avpol 
 
