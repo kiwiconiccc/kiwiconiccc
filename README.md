@@ -17,5 +17,8 @@ src="https://imgur.com/jAsZcOL.png"/>](https://kiwibarrett.atabook.org/)
 src="https://imgur.com/ybFo5cW.png"/>](https://kiwibarrett.straw.page)
 [<img width="1000" 
 src="https://imgur.com/36ovhxH.png"/>](https://pronouns.cc/@kiwiconiccc)
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31bef7dzr5fh6iyhbpqolyxsx6mi&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=292929&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
 <img width="1000" 
 src="https://imgur.com/e1yK4W3.png"/>
